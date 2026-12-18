@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "scenes": [
+    {"scene_id": 1, "animation": {"type": "zoom_in", "start_ms": 0, "duration_ms": 1200}, "sound_effects": []},
+    {"scene_id": 2, "animation": {"type": "slide_up", "start_ms": 0, "duration_ms": 900}, "sound_effects": []},
+    {"scene_id": 3, "animation": {"type": "emphasis", "start_ms": 700, "duration_ms": 300}, "sound_effects": []},
+    {"scene_id": 4, "animation": {"type": "fade_in", "start_ms": 0, "duration_ms": 900}, "sound_effects": []},
+    {"scene_id": 5, "animation": {"type": "zoom_out", "start_ms": 0, "duration_ms": 1200}, "sound_effects": []}
+  ]
+}

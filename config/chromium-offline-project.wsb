@@ -1,0 +1,36 @@
+<Configuration>
+  <Networking>Disable</Networking>
+  <ClipboardRedirection>Enable</ClipboardRedirection>
+  <AudioInput>Disable</AudioInput>
+  <VideoInput>Disable</VideoInput>
+  <PrinterRedirection>Disable</PrinterRedirection>
+  <vGPU>Disable</vGPU>
+  <MemoryInMB>4096</MemoryInMB>
+  <MappedFolders>
+    <MappedFolder>
+      <HostFolder>D:\dev\AI\Sunny-AI-Reels\jobs\playwright_browsers\chromium-1255</HostFolder>
+      <SandboxFolder>C:\Chromium</SandboxFolder>
+      <ReadOnly>true</ReadOnly>
+    </MappedFolder>
+    <MappedFolder>
+      <HostFolder>C:\Users\user\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none</HostFolder>
+      <SandboxFolder>C:\Python312</SandboxFolder>
+      <ReadOnly>true</ReadOnly>
+    </MappedFolder>
+	<MappedFolder>
+      <HostFolder>D:\dev\AI\Sunny-AI-Reels\.venv\Lib\site-packages</HostFolder>
+      <SandboxFolder>C:\PythonPackages</SandboxFolder>
+      <ReadOnly>true</ReadOnly>
+    </MappedFolder>
+      <MappedFolder>
+      <HostFolder>D:\dev\AI\Sunny-AI-Reels\app</HostFolder>
+      <SandboxFolder>C:\SunnyAIReels\app</SandboxFolder>
+      <ReadOnly>true</ReadOnly>
+    </MappedFolder>
+    <MappedFolder>
+      <HostFolder>D:\dev\AI\Sunny-AI-Reels\config</HostFolder>
+      <SandboxFolder>C:\SunnyAIReels\config</SandboxFolder>
+      <ReadOnly>true</ReadOnly>
+    </MappedFolder>
+  </MappedFolders>
+</Configuration>

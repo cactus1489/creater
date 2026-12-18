@@ -1,0 +1,10 @@
+[project]
+name = "sunny-ai-reels"
+version = "0.1.0"
+description = "Korean Instagram Reels automation project for Sunny"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.uv]
+package = false

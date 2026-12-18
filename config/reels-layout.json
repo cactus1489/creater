@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "width": 1080,
+  "height": 1920,
+  "top_ui": 180,
+  "bottom_ui": 340,
+  "left_margin": 64,
+  "right_margin": 48,
+  "right_ui": 150,
+  "title": {
+    "rect": {"x": 64, "y": 220, "width": 818, "height": 240},
+    "font_size": 60,
+    "min_font_size": 32,
+    "max_lines": 3
+  },
+  "image": {"x": 64, "y": 500, "width": 818, "height": 760},
+  "caption": {
+    "rect": {"x": 64, "y": 1300, "width": 818, "height": 240},
+    "font_size": 48,
+    "min_font_size": 32,
+    "max_lines": 3
+  }
+}
